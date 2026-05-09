@@ -4,6 +4,8 @@ import { Toaster } from 'sonner';
 import Navbar from '@/components/ui/Navbar';
 import Footer from '@/components/ui/Footer';
 
+
+
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.pdftools.app'),
   title: {
